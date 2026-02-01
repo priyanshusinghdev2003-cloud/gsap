@@ -1,35 +1,51 @@
 // gsap.to("#box1", {
-//   duration: 5,
-//   x: 200,
-//   y: 400,
+//   x: 500,
+//   duration: 2,
+//   delay: 2,
 //   rotation: 360,
-//   scale: 2,
-//   ease: "power1.inOut",
-//   repeat: -1,
-//   yoyo: true,
-//   backgroundColor: "green",
-//   borderRadius: "50%",
 // });
 
 // gsap.to("#box2", {
-//   x: 400,
-//   duration: 5,
-//   delay: 2,
-//   rotation: 270,
+//   x: 500,
+//   duration: 2,
+//   delay: 4,
+//   rotation: 360,
+//   backgroundColor: "yellow",
 // });
 
-gsap.from("h1", {
-  opacity: 0,
-  duration: 2,
-  y: 100,
-  ease: "power1.inOut",
-  stagger: 1,
-});
-gsap.to("#box", {
-  duration: 2,
+// gsap.to("#box3", {
+//   x: 500,
+//   duration: 2,
+//   delay: 6,
+//   rotation: 360,
+//   backgroundColor: "blue",
+//   borderRadius: "50%",
+// });
+
+let tl = gsap.timeline();
+tl.to("#box1", {
   x: 500,
+  duration: 2,
   delay: 2,
   rotation: 360,
-  repeat: -1,
-  yoyo: true,
+});
+tl.to("#box2", {
+  x: 500,
+  duration: 2,
+  delay: 2,
+  rotation: 360,
+});
+tl.to("#box3", {
+  x: 500,
+  duration: 2,
+  delay: 2,
+  rotation: 360,
+  borderRadius: "50%",
+});
+
+tl.to("h2 span", {
+  opacity: 0,
+  y: -50,
+  duration: 1,
+  stagger: 0.1,
 });
