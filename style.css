@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: gilroy;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: #111;
+    color: #fff;
+}
+#box1,#box{
+    width: 50px;
+    height: 50px;
+    background-color: crimson;
+}
+#box2{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(32, 39, 165);
+}
+h1,h2{
+    position: relative;
+}
