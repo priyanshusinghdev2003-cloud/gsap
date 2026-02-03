@@ -1,30 +1,21 @@
-gsap.registerPlugin(ScrollTrigger);
+let path = `M 10 80 Q 750 80 1490 80`;
+let finalPath = `M 10 80 Q 750 80 1490 80`;
 
-// gsap.from("#page2 #box", {
-//   scale: 0,
-//   opacity: 0,
-//   duration: 2,
-//   rotate: 360,
-//   scrollTrigger: {
-//     trigger: "#page2 #box",
-//     scroller: "body",
-//     markers: true,
-//     start: "top 60%",
-//     end: "top 30%",
-//     scrub: 2,
+let string = document.querySelector("#string");
 
-//   },
-// });
-
-gsap.to("#page2 h1", {
-  transform: "translateX(-190%)",
-  scrollTrigger: {
-    trigger: "#page2 ",
-    scroller: "body",
-    markers: true,
-    start: "top 0%",
-    end: "top -100%",
-    scrub: 1,
-    pin: true,
-  },
+string.addEventListener("mousemove", function (dets) {
+  console.log(dets.y);
+  path = `M 10 80 Q ${dets.x} ${dets.y} 1490 80`;
+  gsap.to("#string path", {
+    attr: { d: path },
+    duration: 0.2,
+    ease: "power3.out",
+  });
+});
+string.addEventListener("mouseleave", function () {
+  gsap.to("#string path", {
+    attr: { d: finalPath },
+    duration: 0.8,
+    ease: "elastic.out(1, 0.2)",
+  });
 });

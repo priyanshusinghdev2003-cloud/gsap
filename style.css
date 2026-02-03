@@ -12,77 +12,10 @@ html,body{
 body{
     background-color: #111;
     color: #fff;
-    overflow-x: hidden;
+    
 }
-/* #page1{
-    height: 100vh;
-    width: 100%;
-    background-color: #df3838;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-#page2{
-    height: 100vh;
-    width: 100%;
-    background-color: #df1f9c;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap:50px;
-}
-#page3{
-    height: 100vh;
-    width: 100%;
-    background-color: #1d0bbf;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-#page4{
-    height: 100vh;
-    width: 100%;
-    background-color: #d7c92a;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-#box{
+#string{
     height: 200px;
-    width: 200px;
-    background-color: #246df6;
-}
-h1{
-    font-size: 50px;
-    position: relative;
-    background-color: red;
-}
-h2{
-    font-size: 50px;
-    position: relative;
-    background-color: rgb(131, 198, 9);
-} */
-
-#page1{
-    height: 100%;
     width: 100%;
-    background-color: #ba1d1d;
-}
-#page2{
-    height: 100%;
-    width: 100%;
-    background-color: #1d64ba83;
-    padding: 5vw 0;
-}
-#page3{
-    height: 100%;
-    width: 100%;
-    background-color: #17a548;
-}
-
-#page2 h1{
-    font-size: 40vw;
-    text-transform: uppercase;
- font-weight: 600;
+    
 }
